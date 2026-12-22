@@ -1,0 +1,499 @@
+html {
+    font-size: min(calc(100vw / 144), 10px);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+}
+
+.poster {
+    width: 144rem;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+h1,
+.attention p {
+    font-family: "Inter", sans-serif;
+    font-size: 6.4rem;
+    font-weight: 400;
+    line-height: 7.7rem;
+    white-space: nowrap;
+}
+
+.run,
+h2 {
+    font-size: 10.9rem;
+    line-height: 13.9rem;
+}
+
+.wind-data p,
+footer p {
+    font-size: 4.7rem;
+    line-height: 5.5rem;
+}
+
+.marquee {
+    display: flex;
+    align-items: center;
+    height: 14.4rem;
+    background-color: #fff300;
+    color: #0a0a0a;
+    overflow: hidden;
+}
+
+.marquee__track {
+    display: flex;
+    width: max-content;
+    flex-shrink: 0;
+}
+
+.marquee__track span {
+    flex-shrink: 0;
+    padding-right: 6.4rem;
+}
+
+.content {
+    padding: 2rem 6.4rem 6rem;
+}
+
+.top-row,
+.middle-row,
+.bottom-row,
+.rain-row {
+    display: flex;
+    gap: 2rem;
+}
+
+.top-row {
+    height: 64.6rem;
+}
+
+.evacuation,
+.danger-column,
+.weather-column,
+.rain-and-wind {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.evacuation,
+.danger-column {
+    width: 53.5rem;
+    flex-shrink: 0;
+}
+
+.people-picture {
+    display: flex;
+    align-items: flex-start;
+    height: 40.1rem;
+    padding: 1.4rem 0 0 1rem;
+    background-image: url("../images/people-sky.png");
+    overflow: hidden;
+}
+
+.people {
+    width: 51.2rem;
+    height: 36.9rem;
+    flex-shrink: 0;
+}
+
+.arrows-picture {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    height: 22.5rem;
+    padding: 1.7rem 4.5rem;
+    background-color: #fff300;
+    overflow: hidden;
+}
+
+.arrow {
+    display: flex;
+    width: 44.5rem;
+    height: 4.7rem;
+    flex-shrink: 0;
+}
+
+.arrow-shaft {
+    width: 0;
+    min-width: 0;
+    height: 4.7rem;
+    flex-grow: 1;
+}
+
+.arrow-tip {
+    width: 4.0237rem;
+    height: 4.7rem;
+    flex-shrink: 0;
+}
+
+.run {
+    position: relative;
+    width: 20.2rem;
+    height: 64.6rem;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.run-letter {
+    position: absolute;
+    top: 0;
+    height: 13.9rem;
+}
+
+.run-letter > span {
+    display: block;
+    transform-origin: top left;
+}
+
+.run-letter:nth-child(1) { left: 4.7rem; }
+.run-letter:nth-child(2) { left: 10.1rem; }
+.run-letter:nth-child(3) { left: 4.2rem; }
+.run-letter:nth-child(4) { left: 6.4rem; }
+.run-letter:nth-child(5) { left: 7.3rem; }
+.run-letter:nth-child(6) { left: 9.3rem; }
+
+.run-letter:nth-child(1) > span { transform: rotate(13deg); }
+.run-letter:nth-child(3) > span { transform: rotate(-14deg); }
+.run-letter:nth-child(5) > span { transform: rotate(-19deg); }
+.run-letter:nth-child(6) > span { transform: rotate(23deg); }
+
+.lightning-picture {
+    display: flex;
+    align-items: flex-start;
+    width: 53.5rem;
+    height: 64.6rem;
+    padding-left: 7.1rem;
+    background-color: #fff300;
+    overflow: hidden;
+}
+
+.black-lightning {
+    position: relative;
+    width: 39.4rem;
+    height: 63.7rem;
+    margin-top: -1.4rem;
+}
+
+.black-branch {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.middle-row {
+    height: 79rem;
+    margin-top: 2rem;
+}
+
+.yellow-picture {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 31.3rem;
+    height: 79rem;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.yellow-lightning {
+    position: relative;
+    width: 31.2rem;
+    height: 76.5rem;
+    flex-shrink: 0;
+}
+
+.bolt-glitch {
+    position: absolute;
+    top: 0.4rem;
+    left: 0;
+}
+
+.danger {
+    position: relative;
+    height: 38.5rem;
+    overflow: hidden;
+}
+
+.danger h2 {
+    margin-top: 3.8rem;
+    margin-left: 0.9rem;
+}
+
+.danger h2 span {
+    display: block;
+}
+
+.danger h2 span + span {
+    margin-top: 1.5rem;
+    margin-left: 0.2rem;
+}
+
+.stripe {
+    position: absolute;
+    left: -11rem;
+    width: calc(100% + 22rem);
+    height: 4.7rem;
+    background-repeat: repeat-x;
+}
+
+.stripe-top {
+    top: 0;
+    background-image: url("../images/stripe-top-tile.svg");
+    background-position: 7.5rem -2.6rem;
+}
+
+.stripe-middle {
+    top: 18.5rem;
+    height: 1.6rem;
+    background-image: url("../images/stripe-middle-tile.svg");
+    background-position-x: 6.2rem;
+}
+
+.stripe-bottom {
+    top: 33.8rem;
+    background-image: url("../images/stripe-bottom-tile.svg");
+    background-position-x: 4.2rem;
+}
+
+.clouds {
+    position: relative;
+    height: 38.5rem;
+    background-image: url("../images/cloud-sky.png");
+    overflow: hidden;
+}
+
+.cloud {
+    position: absolute;
+    left: 53.5rem;
+}
+
+.cloud-large {
+    top: 2.6rem;
+    width: 57.1rem;
+    height: 30.3rem;
+}
+
+.cloud-small-left,
+.cloud-small-bottom {
+    width: 38.5rem;
+    height: 20.4rem;
+}
+
+.cloud-small-left { top: -1.2rem; }
+.cloud-small-bottom { top: 17.3rem; }
+
+.weather-column {
+    width: 42.4rem;
+    flex-shrink: 0;
+}
+
+.media-picture {
+    position: relative;
+    overflow: hidden;
+    background-repeat: no-repeat;
+}
+
+.media-picture video {
+    position: absolute;
+    display: block;
+    max-width: none;
+}
+
+.hurricane {
+    width: 42.4rem;
+    height: 38.5rem;
+    background-image: url("../images/hurricane-poster.png");
+}
+
+.hurricane video {
+    top: -10.4rem;
+    left: 0;
+    width: 42.4rem;
+    height: 54.3rem;
+    object-fit: cover;
+}
+
+.warning-picture {
+    position: relative;
+    width: 42.4rem;
+    height: 38.5rem;
+    background-color: #fff300;
+    overflow: hidden;
+}
+
+.warning-x {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 16.2rem;
+    height: 38.5rem;
+}
+
+.warning {
+    width: 16.2rem;
+    height: 14.1rem;
+}
+
+.attention {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 14.4rem;
+    margin-top: 2rem;
+    background-color: #fff300;
+    color: #0a0a0a;
+    overflow: hidden;
+}
+
+.bottom-row {
+    height: 68.5rem;
+    margin-top: 2rem;
+}
+
+.rain-and-wind {
+    width: 97.9rem;
+    flex-shrink: 0;
+}
+
+.rain {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    justify-items: center;
+    gap: 0.5rem;
+    width: 53.5rem;
+    height: 53.5rem;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.drop-hit {
+    display: block;
+    width: 6.6rem;
+    height: 11.7rem;
+}
+
+.drop {
+    pointer-events: none;
+    width: 6.6rem;
+    height: 11.7rem;
+}
+
+.wind {
+    display: flex;
+    align-items: flex-end;
+    width: 42.4rem;
+    height: 53.5rem;
+    padding: 0 0 2.1rem 2.6rem;
+    flex-shrink: 0;
+    background-image: url("../images/wind-poster.png");
+}
+
+.wind video {
+    top: -33.2rem;
+    left: -14.8rem;
+    width: 91.2rem;
+    height: 104rem;
+    object-fit: cover;
+}
+
+.wind-data {
+    position: relative;
+    width: 32.4rem;
+    height: 13.9rem;
+    padding: 0.6rem 0 0 2.7rem;
+    background-color: #0a0a0a;
+}
+
+.readout,
+.digits {
+    display: flex;
+    align-items: flex-start;
+}
+
+.readout {
+    gap: 0.9rem;
+}
+
+.slot {
+    --digit-h: 5.5rem;
+    display: block;
+    height: var(--digit-h);
+    overflow: hidden;
+    font-variant-numeric: tabular-nums;
+}
+
+.rail,
+.rail > span {
+    display: block;
+}
+
+.rail > span {
+    height: var(--digit-h);
+}
+
+.zigzag-picture {
+    background-color: #fff300;
+    height: 13rem;
+    padding-top: 0.4rem;
+    overflow: hidden;
+}
+
+.zigzag-track {
+    display: flex;
+    width: max-content;
+}
+
+.zigzag-track img {
+    width: 132.6rem;
+    height: 12.2rem;
+    flex-shrink: 0;
+}
+
+.storm-picture {
+    display: flex;
+    flex-direction: column;
+    width: 31.3rem;
+    height: 68.5rem;
+    padding-top: 5.4rem;
+    overflow: hidden;
+}
+
+.storm-letter {
+    display: flex;
+    flex-shrink: 0;
+    transform: translateX(5.9rem);
+}
+
+.storm-letter:nth-child(2) { margin-top: 1.5rem; }
+.storm-letter:nth-child(3) { margin-top: 1.3rem; }
+.storm-letter:nth-child(4) { margin-top: 2.3rem; }
+.storm-letter:nth-child(5) { margin-top: 1.6rem; }
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    height: 5.5rem;
+    margin-top: 4.4rem;
+}
+
+.author {
+    margin-top: 0.4rem;
+}
+
+.people-picture, .clouds, .media-picture { background-size: 100% 100%; }
+.black-branch { width: 39.4rem; height: 63.7rem; }
+.bolt-normal { width: 31.2rem; height: 76.5rem; }
+.bolt-glitch { width: 31.2rem; height: 75.7rem; }
+.storm-letter { width: 17.3rem; height: auto; }
+.storm-letter:nth-child(3) { width: 17.7rem; }
+.stripe { background-size: 10.8437rem 7.3rem; }
+.stripe-middle { background-size: 10.8437rem 1.6rem; }

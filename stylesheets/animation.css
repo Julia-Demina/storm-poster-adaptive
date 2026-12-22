@@ -1,0 +1,324 @@
+
+.marquee__track {
+    animation: marquee-run 8s linear infinite;
+}
+
+@keyframes marquee-run {
+    from { transform: translateX(-8.5rem); }
+    to { transform: translateX(calc(-50% - 8.5rem)); }
+}
+
+
+.people {
+    animation: people-mirror 0.6s steps(1) infinite;
+}
+
+@keyframes people-mirror {
+    0%, 100% { transform: scaleX(1); }
+    50% { transform: scaleX(-1); }
+}
+
+.people:hover,
+.run-letter:hover,
+.cloud:hover {
+    animation-play-state: paused;
+}
+
+
+.run-letter {
+    animation: letter-fall 6s linear infinite;
+}
+
+.run-letter:nth-child(1) { animation-delay: -0.78s; }
+.run-letter:nth-child(2) { animation-delay: -1.50s; }
+.run-letter:nth-child(3) { animation-delay: -2.47s; }
+.run-letter:nth-child(4) { animation-delay: -3.35s; }
+.run-letter:nth-child(5) { animation-delay: -4.41s; }
+.run-letter:nth-child(6) { animation-delay: -5.20s; }
+
+@keyframes letter-fall {
+    from { transform: translateY(-13.9rem); }
+    to { transform: translateY(64.6rem); }
+}
+
+
+.black-lightning {
+    animation: lightning-flash 3.2s linear infinite;
+}
+
+.black-branch {
+    animation: branch-1 3.2s linear infinite;
+}
+
+.black-branch:nth-child(3) { animation-name: branch-2; }
+.black-branch:nth-child(8) { animation-name: branch-3; }
+.black-branch:nth-child(2) { animation-name: branch-4; }
+.black-branch:nth-child(4) { animation-name: branch-5; }
+.black-branch:nth-child(5) { animation-name: branch-6; }
+.black-branch:nth-child(7) { animation-name: branch-7; }
+.black-branch:nth-child(6) { animation-name: branch-8; }
+
+@keyframes branch-1 {
+    0% { clip-path: inset(0 0 100% 0); }
+    10%, 100% { clip-path: inset(0); }
+}
+
+@keyframes branch-2 {
+    0%, 2.5% { clip-path: inset(0 0 100% 0); }
+    12.5%, 100% { clip-path: inset(0); }
+}
+
+@keyframes branch-3 {
+    0%, 4.375% { clip-path: inset(0 0 100% 0); }
+    14.375%, 100% { clip-path: inset(0); }
+}
+
+@keyframes branch-4 {
+    0%, 6.25% { clip-path: inset(0 0 100% 0); }
+    16.25%, 100% { clip-path: inset(0); }
+}
+
+@keyframes branch-5 {
+    0%, 8.125% { clip-path: inset(0 0 100% 0); }
+    18.125%, 100% { clip-path: inset(0); }
+}
+
+@keyframes branch-6 {
+    0%, 10% { clip-path: inset(0 0 100% 0); }
+    20%, 100% { clip-path: inset(0); }
+}
+
+@keyframes branch-7 {
+    0%, 11.875% { clip-path: inset(0 0 100% 0); }
+    21.875%, 100% { clip-path: inset(0); }
+}
+
+@keyframes branch-8 {
+    0%, 13.75% { clip-path: inset(0 0 100% 0); }
+    23.75%, 100% { clip-path: inset(0); }
+}
+
+@keyframes lightning-flash {
+    0%, 55%, 61%, 68% { opacity: 1; }
+    58%, 65%, 74%, 100% { opacity: 0; }
+}
+
+
+.arrow {
+    animation: arrow-wind 2.8s ease-in-out infinite;
+}
+
+.arrow:nth-child(2) {
+    animation-name: arrow-wind-2;
+    animation-duration: 3.6s;
+    animation-delay: -1.07s;
+}
+
+.arrow:nth-child(3) {
+    animation-name: arrow-wind-3;
+    animation-duration: 3.2s;
+    animation-delay: -2.07s;
+}
+
+@keyframes arrow-wind {
+    0%, 100% { width: 44.5rem; transform: translateX(0); }
+    40% { width: 22rem; transform: translateX(0); }
+    70% { width: 26rem; transform: translateX(18.5rem); }
+}
+
+@keyframes arrow-wind-2 {
+    0%, 100% { width: 44.5rem; transform: translateX(0); }
+    32% { width: 23.5rem; transform: translateX(0); }
+    62% { width: 27.5rem; transform: translateX(17rem); }
+}
+
+@keyframes arrow-wind-3 {
+    0%, 100% { width: 44.5rem; transform: translateX(0); }
+    46% { width: 20.5rem; transform: translateX(0); }
+    78% { width: 24.5rem; transform: translateX(20rem); }
+}
+
+
+.yellow-lightning {
+    animation: bolt-shake 0.36s steps(1) infinite;
+}
+
+.bolt-normal { opacity: 0; }
+.bolt-glitch { opacity: 1; }
+
+.yellow-picture:hover .yellow-lightning {
+    animation: none;
+    transform: none;
+}
+
+.yellow-picture:hover .bolt-normal { opacity: 1; }
+.yellow-picture:hover .bolt-glitch { opacity: 0; }
+
+@keyframes bolt-shake {
+    0%, 100% { transform: translate(0); }
+    20% { transform: translate(0.4rem, -0.2rem); }
+    40% { transform: translate(-0.4rem, 0.2rem); }
+    60% { transform: translate(0.3rem, 0.1rem); }
+    80% { transform: translate(-0.3rem, -0.1rem); }
+}
+
+
+.stripe {
+    animation: stripes-run 1.35s linear infinite;
+}
+
+@keyframes stripes-run {
+    from { transform: translateX(0); }
+    to { transform: translateX(10.8437rem); }
+}
+
+
+.cloud {
+    animation: cloud-flight 6s linear infinite;
+}
+
+.cloud-large { animation-delay: -2s; }
+.cloud-small-left { animation-delay: -4s; }
+
+
+@keyframes cloud-flight {
+    from { transform: translateX(0); }
+    to { transform: translateX(-120rem); }
+}
+
+
+.warning-x {
+    animation: warning-x 3.7s linear infinite alternate;
+}
+
+.warning {
+    animation: warning-y 2.9s linear infinite alternate;
+}
+
+@keyframes warning-x {
+    from { transform: translateX(0); }
+    to { transform: translateX(var(--warning-x, 26.2rem)); }
+}
+
+@keyframes warning-y {
+    from { transform: translateY(0); }
+    to { transform: translateY(var(--warning-y, 24.4rem)); }
+}
+
+
+.attention {
+    animation: attention-colors 1.8s steps(1) infinite;
+}
+
+@keyframes attention-colors {
+    0%, 100% { background-color: #fff300; color: #0a0a0a; }
+    33.333% { background-color: #ffffff; color: #0a0a0a; }
+    66.667% { background-color: #0a0a0a; color: #fff300; }
+}
+
+
+.drop {
+    transform: rotate(0deg);
+    transition: transform 0.55s ease-in-out 2s;
+}
+
+.drop-hit:hover .drop {
+    transform: rotate(180deg);
+    transition-duration: 0s;
+    transition-delay: 0s;
+}
+
+
+.rail {
+    animation: roll 2s steps(10) infinite;
+}
+
+.slot:nth-child(2) .rail { animation-duration: 1.7s; }
+.slot:nth-child(3) .rail { animation-duration: 1.3s; }
+.slot:nth-child(4) .rail { animation-duration: 0.9s; }
+
+@keyframes roll {
+    from { transform: translateY(0); }
+    to { transform: translateY(calc(var(--digit-h) * -10)); }
+}
+
+
+.storm-letter {
+    animation: storm-slide 0.95s ease-in-out infinite alternate;
+}
+
+.storm-letter:nth-child(2) { animation-delay: -0.12s; }
+.storm-letter:nth-child(3) {
+    animation-name: storm-slide-o;
+    animation-delay: -0.24s;
+}
+.storm-letter:nth-child(4) { animation-delay: -0.36s; }
+.storm-letter:nth-child(5) { animation-delay: -0.48s; }
+
+@keyframes storm-slide {
+    from { transform: translateX(0); }
+    to { transform: translateX(var(--storm-x, 14rem)); }
+}
+
+@keyframes storm-slide-o {
+    from { transform: translateX(0); }
+    to { transform: translateX(var(--storm-o-x, 13.6rem)); }
+}
+
+
+.zigzag-track {
+    animation: zigzag-run 3s linear infinite;
+}
+
+@keyframes zigzag-run {
+    from { transform: translateX(-1.7rem); }
+    to { transform: translateX(-134.3rem); }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .poster *,
+    .poster *::before,
+    .poster *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .drop-hit:hover .drop {
+        transform: rotate(0deg);
+    }
+
+    .media-picture video {
+        display: none;
+    }
+
+    .cloud { transform: none; }
+    .cloud-large { left: 17.8rem; }
+    .cloud-small-left { left: -9rem; }
+    .cloud-small-bottom { left: -10.5rem; }
+    .bolt-normal { opacity: 1; }
+    .bolt-glitch { opacity: 0; }
+
+    .marquee__track {
+        transform: translateX(-8.5rem);
+    }
+
+    .run-letter:nth-child(1) { top: -3.7rem; }
+    .run-letter:nth-child(2) { top: 5.7rem; }
+    .run-letter:nth-child(3) { top: 18.4rem; }
+    .run-letter:nth-child(4) { top: 29.9rem; }
+    .run-letter:nth-child(5) { top: 43.8rem; }
+    .run-letter:nth-child(6) { top: 54.1rem; }
+
+    .warning-x {
+        transform: translateX(6.4rem);
+    }
+
+    .warning {
+        transform: translateY(22.5rem);
+    }
+
+    .zigzag-track {
+        transform: translateX(-1.7rem);
+    }
+}
